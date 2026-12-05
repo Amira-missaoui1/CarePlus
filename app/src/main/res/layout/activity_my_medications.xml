@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/careplus_background"
+    android:padding="16dp">
+
+    <!-- Page Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Medications"
+        android:textColor="@color/dark_text"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:paddingTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage your medications and daily reminders."
+        android:textColor="@color/gray_text"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Medications Fragment Container -->
+    <FrameLayout
+        android:id="@+id/medicationsFragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Back Button at the Bottom -->
+    <Button
+        android:id="@+id/btnBackMedications"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Back"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/careplus_blue"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="24dp"/>
+
+</LinearLayout>

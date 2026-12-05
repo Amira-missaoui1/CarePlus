@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF4F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Medical Profile"
+            android:textColor="#247BA0"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update your personal medical information"
+            android:textColor="#718096"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- BASIC INFORMATION -->
+
+        <TextView
+            style="@style/EditSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Basic Information"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date of Birth"
+            android:textStyle="bold"
+            android:textColor="#243746"/>
+
+        <EditText
+            android:id="@+id/editDateOfBirth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Example: 15/06/2000"
+            android:inputType="text"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Height (cm)"
+            android:textStyle="bold"
+            android:textColor="#243746"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/editHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter height in cm"
+            android:inputType="numberDecimal"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weight (kg)"
+            android:textStyle="bold"
+            android:textColor="#243746"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/editWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter weight in kg"
+            android:inputType="numberDecimal"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Blood Group"
+            android:textStyle="bold"
+            android:textColor="#243746"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/editBloodGroup"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <!-- MEDICAL HISTORY -->
+
+        <TextView
+            style="@style/EditSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medical History"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Allergies"
+            android:textColor="#243746"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <CheckBox
+            android:id="@+id/cbNoAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No known allergies"/>
+
+        <CheckBox
+            android:id="@+id/cbFoodAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Food allergies"/>
+
+        <CheckBox
+            android:id="@+id/cbMedicationAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medication allergies"/>
+
+        <CheckBox
+            android:id="@+id/cbEnvironmentalAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Environmental allergies"/>
+
+        <CheckBox
+            android:id="@+id/cbOtherAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Other"/>
+
+        <EditText
+            android:id="@+id/etOtherAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Specify other allergies"
+            android:background="@drawable/home_card_background"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:inputType="textMultiLine"/>
+
+        <!-- CHRONIC CONDITIONS -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chronic Conditions"
+            android:textColor="#243746"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <CheckBox
+            android:id="@+id/cbNoConditions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="None"/>
+
+        <CheckBox
+            android:id="@+id/cbDiabetes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diabetes"/>
+
+        <CheckBox
+            android:id="@+id/cbAsthma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Asthma"/>
+
+        <CheckBox
+            android:id="@+id/cbHypertension"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hypertension"/>
+
+        <CheckBox
+            android:id="@+id/cbHeartCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Heart condition"/>
+
+        <CheckBox
+            android:id="@+id/cbOtherConditions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Other"/>
+
+        <EditText
+            android:id="@+id/etOtherConditions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Specify other conditions"
+            android:background="@drawable/home_card_background"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:inputType="textMultiLine"/>
+
+        <!-- PREVIOUS SURGERIES -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Previous Surgeries"
+            android:textColor="#243746"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgSurgeries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbNoSurgeries"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No"/>
+
+            <RadioButton
+                android:id="@+id/rbYesSurgeries"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Yes"/>
+
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etPreviousSurgeries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Describe previous surgeries"
+            android:background="@drawable/home_card_background"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:inputType="textMultiLine"/>
+
+        <!-- MEDICATIONS -->
+
+        <TextView
+            style="@style/EditSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medications"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage your medications"
+            android:textColor="#718096"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/medicationContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <Button
+            android:id="@+id/btnAddMedication"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="+ Add Medication"
+            android:textAllCaps="false"
+            android:textColor="#247BA0"
+            android:backgroundTint="#D6EBF3"
+            android:layout_marginTop="8dp"/>
+
+
+        <!-- SAVE BUTTON -->
+
+        <Button
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save Changes"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#247BA0"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

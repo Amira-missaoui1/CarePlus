@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/careplus_background"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="16dp"
+    android:paddingBottom="12dp">
+
+    <!-- CarePlus Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CarePlus"
+        android:textColor="@color/careplus_blue"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="28dp"/>
+
+    <!-- Page Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Medical Profile"
+        android:textColor="@color/dark_text"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:gravity="start"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Complete your health information step by step."
+        android:textColor="@color/gray_text"
+        android:textSize="14sp"
+        android:gravity="start"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Progress Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your progress"
+        android:textColor="@color/dark_text"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:gravity="start"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/profileProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:progress="0"
+        android:max="3"
+        android:progressTint="@color/careplus_blue"
+        android:progressBackgroundTint="#D5E4EA"/>
+
+    <!-- Progress Text -->
+    <TextView
+        android:id="@+id/tvProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 of 3 sections completed"
+        android:textColor="@color/gray_text"
+        android:textSize="13sp"
+        android:gravity="start"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Fragment Container -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

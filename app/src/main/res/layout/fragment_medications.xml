@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollViewMedications"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/careplus_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medications"
+            android:textColor="@color/dark_text"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add the medications you currently take."
+            android:textColor="@color/gray_text"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Medication Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medication Name"
+            android:textColor="@color/dark_text"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etMedicationName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter medication name"
+            android:inputType="textCapSentences"
+            android:background="@drawable/home_card_background"
+            android:padding="14dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Dosage -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dosage"
+            android:textColor="@color/dark_text"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="18dp" />
+
+        <EditText
+            android:id="@+id/etDosage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter prescribed dosage"
+            android:inputType="text"
+            android:background="@drawable/home_card_background"
+            android:padding="14dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Frequency -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Frequency"
+            android:textColor="@color/dark_text"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="18dp" />
+
+        <Spinner
+            android:id="@+id/spinnerFrequency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/home_card_background"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Daily reminder times -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Reminder Times"
+            android:textColor="@color/dark_text"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add one or more times for your daily reminders. Tap a selected time to remove it."
+            android:textColor="@color/gray_text"
+            android:textSize="13sp"
+            android:layout_marginTop="5dp" />
+
+        <Button
+            android:id="@+id/btnAddReminderTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Add Reminder Time"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/careplus_blue"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvNoReminderTimes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No reminder time selected yet."
+            android:textColor="@color/gray_text"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:id="@+id/selectedReminderTimesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp" />
+
+        <!-- Add / Update button -->
+        <Button
+            android:id="@+id/btnAddMedication"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Medication"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/careplus_blue"
+            android:layout_marginTop="20dp" />
+
+        <!-- Added medications -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Added Medications"
+            android:textColor="@color/dark_text"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:layout_marginTop="28dp" />
+
+        <LinearLayout
+            android:id="@+id/medicationsListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp" />
+
+        <!-- Retained for compatibility with the existing Fragment code.
+             They are hidden because My Medications is now independent. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnPreviousMedications"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Previous"
+                android:textColor="@color/careplus_blue"
+                android:backgroundTint="@color/white" />
+
+            <Button
+                android:id="@+id/btnNextMedications"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:text="Next"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/careplus_blue" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/careplus_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_calendar"
+                android:contentDescription="Calendar"
+                android:tint="@color/careplus_blue" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:text="My Appointments"
+                android:textColor="@color/dark_text"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Manage your medical appointments"
+            android:textColor="@color/gray_text"
+            android:textSize="14sp" />
+
+        <!-- UPCOMING APPOINTMENTS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Upcoming Appointments"
+            android:textColor="@color/dark_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Upcoming empty message -->
+        <TextView
+            android:id="@+id/tvNoUpcomingAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/home_card_background"
+            android:gravity="center"
+            android:padding="24dp"
+            android:text="No upcoming appointments yet."
+            android:textColor="@color/gray_text"
+            android:textSize="14sp"
+            android:visibility="visible" />
+
+        <!-- Upcoming appointment cards Ce LinearLayout est initialement vide. Il servira de conteneur pour les cartes des rendez-vous. -->
+        <LinearLayout
+            android:id="@+id/layoutUpcomingAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- PAST APPOINTMENTS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Past Appointments"
+            android:textColor="@color/dark_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Past empty message -->
+        <TextView
+            android:id="@+id/tvNoPastAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/home_card_background"
+            android:gravity="center"
+            android:padding="24dp"
+            android:text="No past appointments yet."
+            android:textColor="@color/gray_text"
+            android:textSize="14sp"
+            android:visibility="visible" />
+
+        <!-- Past appointment cards -->
+        <LinearLayout
+            android:id="@+id/layoutPastAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- BOOK APPOINTMENT BUTTON -->
+        <Button
+            android:id="@+id/btnBookAppointment"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="@color/careplus_blue"
+            android:text="Book an Appointment"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

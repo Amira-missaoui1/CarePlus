@@ -1,0 +1,10 @@
+<resources>
+    <!-- CarePlus Color Palette -->
+    <color name="careplus_blue">#247BA0</color>
+    <color name="careplus_background">#EAF4F8</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="dark_text">#243746</color>
+    <color name="gray_text">#718096</color>
+</resources>

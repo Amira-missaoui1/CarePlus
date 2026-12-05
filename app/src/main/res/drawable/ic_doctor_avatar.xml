@@ -1,0 +1,28 @@
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#DCEFF7"
+        android:pathData="M32,0 A32,32 0,1 1,32 64 A32,32 0,1 1,32 0"/>
+
+    <!-- Head -->
+    <path
+        android:fillColor="#247BA0"
+        android:pathData="M32,14 A9,9 0,1 0,32 32 A9,9 0,1 0,32 14"/>
+
+    <!-- Body -->
+    <path
+        android:fillColor="#247BA0"
+        android:pathData="M14,55 C15,43 22,36 32,36 C42,36 49,43 50,55 Z"/>
+
+    <!-- Medical cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,39 H35 V44 H40 V50 H35 V55 H29 V50 H24 V44 H29 Z"/>
+
+</vector>
